@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "本地网站信息查看器",
+  "version": "3.1.0",
+  "description": "打开弹窗查看当前网站的sessionid、Access Token、Refresh Token及完整Cookie；不上传、不保存。",
+  "permissions": ["cookies", "activeTab"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "action": {"default_popup": "popup.html"}
+}
