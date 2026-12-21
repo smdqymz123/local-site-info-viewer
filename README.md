@@ -2,7 +2,7 @@
 
 打开弹窗即可查看当前网站的 sessionid、Access Token、Refresh Token 与完整 Cookie。本地浏览器扩展，无需账号，不上传、不保存。
 
-**[安装说明](#安装)** · [发行记录](https://github.com/smdqymz123/local-site-info-viewer/releases) · [反馈问题](https://github.com/smdqymz123/local-site-info-viewer/issues)
+**[下载扩展压缩包](https://github.com/smdqymz123/local-site-info-viewer/releases/latest/download/local-site-info-viewer-v1.0.0.zip)** · [安装说明](#安装) · [发行记录](https://github.com/smdqymz123/local-site-info-viewer/releases) · [反馈问题](https://github.com/smdqymz123/local-site-info-viewer/issues)
 
 ## 安装
 
